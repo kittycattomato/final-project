@@ -14,11 +14,30 @@
 
     <style>
   
+      /* For my project 3 I used GenAI I used tools like chatGPT and just google AI when I search up something it pops up as google AI. I used these tools to answer some questions that haven't been answers, I used these tools if I needed help and had questions I had, it help me learn. All of the parts below identify what is affected by AI on my site, after I used AI I look at w3schools and type in what AI told me, for example i asked how to keep the navigation bar to stick to the top, AI told me to put position: fixed; I now search in W3schools position: fixed and it shows me examples and from there I start putting it in my codes (this applies to all parts that AI was used).
+
+The parts that I used for AI:
+
+    /* I asked AI how I can keep the navagation bar to stick to the top */ 
+/*In the .topnav: position: fixed;
+
+ /* I asked AI how use the top bar on a website page*/ 
+/*.topnav
+.topnav a
+
+   /* I asked AI how I can make sure my text goes above my images*/ 
+/*Z-index 
+
+ /* I asked AI how I can make vertical lines ".vl" */ 
+/*.vl how to make vertical lines so i can show my website is in 1200px
+*/
+      
+      
 
       .container
       {
         width: 1200px;
-        margin: 0;
+        margin: auto;
         text-align: center;
         position: relative;
   grid-template-columns: auto auto auto;
@@ -412,14 +431,7 @@ z-index: 10;
         color: black;
       }
 
-      .textresume5 {
-        position: absolute;
-  top: 715px;
-  left: 805px;
-        font-size: 50px;
-        font-family: "Tangerine", cursive;
-        color: black;
-      }
+    
       
       .project1 {
         font-size: 100px;
@@ -588,7 +600,16 @@ ul li {
   left: 750px;
         width: 350px;
         z-index: 10;
+        float: none;
       }
+      
+      a:active {
+  background-color: white;
+}
+      
+      a:visited {
+  color: grey;
+}
       
       .projecttext1 {
         font-size: 30px;
@@ -661,7 +682,24 @@ top: 1270px;
         font-family: "Playfair Display";
         
       }
+      
+     
+      
+      .table, th, td {
+         border: 1px solid black;
+  color: black;
+
+      }
+      
+      .skillstable {
+        top: 750px;
+        position: absolute;
+        width: 10px;
+        font-size: 15px;
+        left: 710;
   
+      }
+      
     </style>
   </head>
   
@@ -680,18 +718,18 @@ top: 1270px;
 <div id="Home">
   <div class="container">
 
-<img src="notes.png" class="notes" alt="note folder">
+<img src="notes.png" class="notes" alt="note folder" style="width:800px;">
   <div class="portfolio">Portfolio</div>
     
     <h5>Designed by Isa Ivic</h5>
   <h6>2026</h6>
   
-    <img src="laceboww.jpg" class="laceboww" alt="lace decoration">
-  <img src="laceboww2.png" class="laceboww2" alt="lace decoration">
+    <img src="laceboww.jpg" class="laceboww" alt="lace decoration" style="width:300px;">
+  <img src="laceboww2.png" class="laceboww2" alt="lace decoration" style="width:300px;">
     
     
 
-  <img src="silverheart.jpg" class="silverheart" alt="decortaion">
+  <img src="silverheart.jpg" class="silverheart" alt="decortaion" style="width:300px;">
 </div>
     </div>
 
@@ -700,12 +738,13 @@ top: 1270px;
  <h3>About</h3>
   <h4>Me</h4>
   
-        <img src="isaphoto.jpeg" class="isaphoto" alt="photo of me">
+        <img src="isaphoto.jpeg" class="isaphoto" alt="photo of me" style="width:230px;">
         
         <p>
           Hello! My name is Isa Ivic, I am in my <br>
           second year in Global Business and Digital<br>
-          Arts at the University of Waterloo, I have<br>
+          Arts at the <a href="https://uwaterloo.ca/">University of Waterloo</a>
+, I have<br>
           a passion for UX design, I am a hardworking <br>
           and motivated person. I am always reaching <br>
           for creativity in my work, creativity is something <br>
@@ -713,6 +752,7 @@ top: 1270px;
           passionate about.
         </p>
       
+        
         
   <img src="page2.jpg" class="page2notes" alt="page 2 notes">
   <img src="Skills.png" class="Skills" alt="icon adobe">
@@ -723,7 +763,7 @@ top: 1270px;
   <div class="container">
 <img src="resume.png" class="resumepage" alt="resume">
     
-            <img src="isaphoto2.jpeg" class="isaphoto2" alt="photo of me">
+            <img src="isaphoto2.jpeg" class="isaphoto2" alt="photo of me" style="width:180px;">
 
     
     <h1 id="Textresume" class="textresume">Isabella Ivic</h1>
@@ -777,31 +817,68 @@ top: 1270px;
 </ul>
     
     
-    <ul id="list1" class="list1">
-      <li>English</li>
-      <li>Spanish</li>
     
-</ul>
+
+    
       
     <h3 id="textresume4" class="textresume4">Skills</h3>
     
-    <h3 id="textresume5" class="textresume5">Language</h3>
     
-  
+  <table class="skillstable" style="width:10%">
+  <tr>
+    <th>Platform</th>
+    <th>Skill level</th>
+    <th>Years of experience</th>
+  </tr>
+  <tr>
+    <td>Premire pro</td>
+    <td>Advanced</td>
+    <td>5 years</td>
+    
+  </tr>
+  <tr>
+    <td>Photoshop</td>
+    <td>Advanced</td>
+    <td>5 years</td>
+      
+  </tr>
+  <tr> 
+    <td>Illustrator</td>
+    <td>Intermediate</td>
+    <td>2 years</td>
+    
+    </tr>
+  <tr> 
+    <td>InDesign</td>
+    <td>Intermediate</td>
+    <td>2 years</td>
+    
+    </tr>
+  <tr> 
+    <td>Audition</td>
+    <td>Beginner</td>
+    <td>3 months</td>
+    
+    
+  </tr>
+</table>
+    
+    
+    
     
 </div>
    </div>
   
 <div id="Projects">
   <div class="container">
-<img src="Frame.jpg" class="Frame" alt="Frame">
-  <img src="Frame2.jpg" class="Frame2" alt="Frame2">
+<img src="Frame.jpg" class="Frame" alt="Frame" style="width: 500px;">
+  <img src="Frame2.jpg" class="Frame2" alt="Frame2" style="width: 500px;">
     <p id="project1" class="project1">Project1</p>
     <p id="project2" class="project2">Project2</p>
     
-    <img src="projectdesign.png" class="projectdesign" alt="project1">
-   <img src="projectdesign2.png" class="projectdesign2" alt="project2">
-       <img src="posterdesign.png" class="posterdesign" alt="project1">
+    <img src="projectdesign.png" class="projectdesign" alt="project1" style="width:290px;">
+   <img src="projectdesign2.png" class="projectdesign2" alt="project2" style="width:290px;">
+       <img src="posterdesign.png" class="posterdesign" alt="project1" style="width:350px;">
 
         <h1 id="projecttext" class="projecttext"> 
 Overview</h1>
@@ -854,7 +931,7 @@ Design </h1>
     
     <h1>
       226-507-7017<br>
-<a href="mailto:ivic06isa@gmail.com">ivic06isa@gmail.com</a><br>  
+<a href="mailto:i3ivic@uwaterloo.ca">i3ivic@uwaterloo.ca</a><br>  
       
       
     </h1>
